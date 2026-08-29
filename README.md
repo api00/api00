@@ -1,71 +1,52 @@
-<div align="center">
+<a href="https://codebyapi.xyz"><img src="https://codebyapi.xyz/github/header.svg" alt="Api Alam — I solve
+  boring problems with code." width="100%" /></a>
 
   <br />
 
-  # Api Alam
+  ### `01 / Now`
 
-  **I solve boring problems with code.**
-
-  Bootstrap founder · Shipping SaaS in public · Building MVPs for other founders
-
-  <br />
-
-  [**codebyapi.xyz**](https://codebyapi.xyz) &nbsp;·&nbsp; [X @codebyapi](https://x.com/codebyapi)
-  &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/api-alam/) &nbsp;·&nbsp; [Book a
-  call](https://cal.com/api-alam-o1s7yv/mvp-scoping-call)
+  Building **[BulkShare](https://bulkshare.cloud)** in public, and shipping fixed-price MVPs for founders
+  who want to launch in weeks, not months.
 
   <br />
 
-  </div>
+  ### `02 / Shipped`
 
-  ---
+  <img src="https://codebyapi.xyz/github/products.svg" alt="bulkshare.cloud — $225 MRR · AutomationLab — 5
+  clients, 20,000 BDT/mo · ilearnx.live — 15k+ users, exited" width="100%" />
 
-  ### Now
-
-  Building **[BulkShare](https://bulkshare.cloud)** — bulk file sharing for teams — and shipping fixed-price
-  MVPs for founders who want to launch in weeks, not months.
-
-  <br />
-
-  ### Products
-
-  | | Product | Role | Result |
-  |:--|:--|:--|:--|
-  | `2026` | [bulkshare.cloud](https://bulkshare.cloud) | Founder | $225 MRR, growing |
-  | `2024` | [AutomationLab](https://automationlab.codebyapi.xyz) | Agency founder | 5 clients · 20,000
-  BDT/mo |
-  | `2023` | [ilearnx.live](https://ilearnx.live) | Co-founder | 15k+ users · exited |
+  <sup>[bulkshare.cloud](https://bulkshare.cloud) &nbsp;·&nbsp;
+  [AutomationLab](https://automationlab.codebyapi.xyz) &nbsp;·&nbsp;
+  [ilearnx.live](https://ilearnx.live)</sup>
 
   <br />
 
-  ### Co-maker with [Tibo Louis-Lucas](https://x.com/tibo_maker)
+  ### `03 / Co-maker`
 
-  One year building alongside one of the most-followed indie makers on X (200k+), across a $1M+ MRR
-  portfolio:
+  One year building alongside **[Tibo Louis-Lucas](https://x.com/tibo_maker)** — 200k+ on X, $1M+ MRR
+  portfolio.
 
-  [outrank.so](https://outrank.so) · [revid.ai](https://revid.ai) · [postsyncer.com](https://postsyncer.com)
-  · [superx.so](https://superx.so) · [feather.so](https://feather.so)
-
-  <br />
-
-  ### Stack
-
-  `Next.js` `TypeScript` `React` `Tailwind` `Supabase` `Postgres` `Stripe` `Vercel` `OpenAI`
+  <sup>[outrank.so](https://outrank.so) &nbsp;·&nbsp; [revid.ai](https://revid.ai) &nbsp;·&nbsp;
+  [postsyncer.com](https://postsyncer.com) &nbsp;·&nbsp; [superx.so](https://superx.so) &nbsp;·&nbsp;
+  [feather.so](https://feather.so)</sup>
 
   <br />
 
-  ---
+  ### `04 / Stack`
 
-  <div align="center">
-
-  <br />
-
-  **Have an idea that needs to exist?**
-
-  One MVP. Fixed price. Live in 2–3 weeks.
-
-  [**Work with me →**](https://codebyapi.xyz/work-with-me)
+  `Next.js` &nbsp;`TypeScript` &nbsp;`React` &nbsp;`Tailwind` &nbsp;`Supabase` &nbsp;`Postgres`
+  &nbsp;`Stripe` &nbsp;`Vercel` &nbsp;`OpenAI`
 
   <br />
 
-  </div>
+  ### `05 / Work with me`
+
+  <a href="https://codebyapi.xyz/work-with-me"><img src="https://codebyapi.xyz/github/cta.svg" alt="Have an
+  idea that needs to exist? One MVP. Fixed price. Live in 2–3 weeks. Work with me →" width="100%" /></a>
+
+  <p align="center"><sup>
+  <a href="https://codebyapi.xyz">codebyapi.xyz</a> &nbsp;·&nbsp;
+  <a href="https://x.com/codebyapi">X @codebyapi</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/api-alam/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://cal.com/api-alam-o1s7yv/mvp-scoping-call">Book a call</a>
+  </sup></p>
