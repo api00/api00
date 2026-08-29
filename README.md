@@ -1,71 +1,71 @@
 <div align="center">
 
-# 👨🏻‍💻 Api Alam
+  <br />
 
-### Digital Craftsman • Indie Creator • Shipping in Public
+  # Api Alam
 
-*"I build profitable SaaS products in public. Turning ideas into revenue-generating reality, one line of code at a time."*
+  **I solve boring problems with code.**
 
-[Portfolio](https://codebyapi.xyz/) • [Twitter/X](https://x.com/apialamapu) • [LinkedIn](https://linkedin.com/in/api-alam) • [Book a Call](https://codebyapi.xyz/)
+  Bootstrap founder · Shipping SaaS in public · Building MVPs for other founders
 
----
+  <br />
 
-</div>
+  [**codebyapi.xyz**](https://codebyapi.xyz) &nbsp;·&nbsp; [X @codebyapi](https://x.com/codebyapi)
+  &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/api-alam/) &nbsp;·&nbsp; [Book a
+  call](https://cal.com/api-alam-o1s7yv/mvp-scoping-call)
 
-### ✦ The Manifesto
+  <br />
 
-I don't just write code; I build businesses. I believe in the power of **Micro-SaaS**, 
-the transparency of **Building in Public**, and the art of the **Minimal Viable Product**. 
-Currently focusing on bridging the gap between complex AI and everyday utility.
+  </div>
 
-### 📊 Shipping Dashboard
+  ---
 
-> These stats represent the results of shipping 12+ products to over 5,000 users.
-```text
-  PRODUCTS SHIPPED : 12+
-  ACTIVE USERS     : 5,000+
-  CURRENT FOCUS    : AI-Powered Automation
-  STATUS           : 🟢 Available for Collaboration
-```
+  ### Now
 
-### 🏗️ Projects That Ship
+  Building **[BulkShare](https://bulkshare.cloud)** — bulk file sharing for teams — and shipping fixed-price
+  MVPs for founders who want to launch in weeks, not months.
 
-From idea to revenue. Here is what I am currently building:
+  <br />
 
-- **iLearnX** — Interactive learning platform for modern education.
-- **WeBot** — AI-powered chatbot solutions for businesses.
-- **ProjectPulse** — Project management and team collaboration tool.
-- **AutomationLab** — Workflow automation and productivity tools.
-- **QuickQuiz** — Fast and engaging quiz platform for learning.
-- **Sophia** — AI assistant for smart conversations.
+  ### Products
 
-### 🛠️ Technical Stack
+  | | Product | Role | Result |
+  |:--|:--|:--|:--|
+  | `2026` | [bulkshare.cloud](https://bulkshare.cloud) | Founder | $225 MRR, growing |
+  | `2024` | [AutomationLab](https://automationlab.codebyapi.xyz) | Agency founder | 5 clients · 20,000
+  BDT/mo |
+  | `2023` | [ilearnx.live](https://ilearnx.live) | Co-founder | 15k+ users · exited |
 
-*"A craftsman is only as good as his tools."*
+  <br />
 
-| Category | Stack |
-|----------|-------|
-| **Backend** | Javascript / PHP / Laravel • C# / .NET • Java |
-| **Frontend** | React • Tailwind CSS • Next.js |
-| **Intelligence** | OpenAI API • RAG • LangChain • Prompt Engineering |
-| **Workflow** | Git • Docker • Terminal-first development |
+  ### Co-maker with [Tibo Louis-Lucas](https://x.com/tibo_maker)
 
-### 🌑 In The Lab (Current Sprint)
+  One year building alongside one of the most-followed indie makers on X (200k+), across a $1M+ MRR
+  portfolio:
 
-- 🧪 **Mimic.so** — AI-powered writing style analyzer.
-- 🏛️ **Webot.live** — Specializing in UK immigration law niches.
-- 🎓 **AIUB Alumnus** — Building tools for the next generation of students.
+  [outrank.so](https://outrank.so) · [revid.ai](https://revid.ai) · [postsyncer.com](https://postsyncer.com)
+  · [superx.so](https://superx.so) · [feather.so](https://feather.so)
 
-<div align="center">
+  <br />
 
----
+  ### Stack
 
-**Let's build the future together.**
+  `Next.js` `TypeScript` `React` `Tailwind` `Supabase` `Postgres` `Stripe` `Vercel` `OpenAI`
 
-If you're a founder, a fellow builder, or just someone who appreciates clean code—let's connect.
+  <br />
 
-[Schedule a 30-min sync →](https://codebyapi.xyz/)
+  ---
 
-*12+ Products • 5k+ Users • Built with Passion*
+  <div align="center">
 
-</div>
+  <br />
+
+  **Have an idea that needs to exist?**
+
+  One MVP. Fixed price. Live in 2–3 weeks.
+
+  [**Work with me →**](https://codebyapi.xyz/work-with-me)
+
+  <br />
+
+  </div>
