@@ -11,23 +11,21 @@
   <a href="https://www.linkedin.com/in/api-alam/"><img src="https://img.shields.io/badge/LinkedIn-Api%20Alam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-## 📦 What I've built
+### 📦 What I've built
 
-| Project | What it is | Role |
-| :-- | :-- | :-- |
-| [**BulkShare**](https://bulkshare.cloud) | Send one file to many people and see who opened it. 1,400+ users | Founder |
-| [**Bewerbungsfoto App**](https://bewerbungsfotoapp.de) | Free AI tool that turns a selfie into a German CV photo | Founder |
-| [**AutomationLab**](https://automationlab.codebyapi.xyz) | Automation agency | Founder |
-| [**ilearnx.live**](https://ilearnx.live) | Learning platform (exited 2023) | Co-founder |
+- **[BulkShare](https://bulkshare.cloud)**: send one file to many people and see who opened it. 1,400+ users.
+- **[Bewerbungsfoto App](https://bewerbungsfotoapp.de)**: free AI tool that turns a selfie into a German CV photo.
+- **[AutomationLab](https://automationlab.codebyapi.xyz)**: my automation agency.
+- **[ilearnx.live](https://ilearnx.live)**: learning platform I co-founded (exited 2023).
 
-## 🤝 Built with great founders
+### 🤝 Built with great founders
 
 I worked with [Tibo Louis-Lucas](https://x.com/tibo_maker) and built free SEO and viral mini tools for [Outrank](https://outrank.so), [Revid](https://revid.ai), [PostSyncer](https://postsyncer.com), [SuperX](https://superx.so) and [Feather](https://feather.so).
 
-## 🛠️ Stack
+### 🛠️ Stack
 
 Next.js · TypeScript · React · Tailwind · Supabase · PostgreSQL · Stripe · Vercel · OpenAI
 
-## 💬 Say hi
+### 💬 Say hi
 
 👉 [codebyapi.xyz](https://codebyapi.xyz) or [book a call](https://cal.com/api-alam-o1s7yv/mvp-scoping-call)
